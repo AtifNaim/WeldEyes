@@ -1,0 +1,15 @@
+# IRIV EdgeAI CM5 (Raspberry Pi OS, Python 3)
+flask
+opencv-python
+numpy
+pillow
+requests
+ultralytics          # YOLO26n-cls training and CPU fallback inference
+# HailoRT / hailo_platform: install from Hailo's Raspberry Pi packages (e.g. `sudo apt install hailo-all`), not from pip
+
+# Accuracy-test scripts (laptop)
+matplotlib
+
+# Compile server (x86 Docker image) also needs:
+#   fastapi, uvicorn, python-multipart, onnx, onnxslim
+#   + Hailo Dataflow Compiler 3.34 wheel (download from the Hailo Developer Zone; licensed, not included here)

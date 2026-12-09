@@ -1,0 +1,7 @@
+{
+  "url": "http://YOUR-SERVER-IP:8001",
+  "api_key": "PASTE-THE-KEY-FROM-weldeyes.env-HERE",
+  "poll_s": 15,
+  "max_total_min": 45,
+  "max_consecutive_errors": 8
+}

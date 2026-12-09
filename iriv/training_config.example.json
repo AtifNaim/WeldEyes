@@ -1,0 +1,11 @@
+{
+  "full_epochs": 20,
+  "inc_epochs": 8,
+  "inc_lr0": 0.001,
+  "inc_freeze": 6,
+  "replay_per_class": 30,
+  "holdout_per_class": 6,
+  "gate_acc_tolerance": 0.05,
+  "max_new_for_incremental": 300,
+  "seed": 42
+}
