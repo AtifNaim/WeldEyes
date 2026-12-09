@@ -1,0 +1,30 @@
+# --- Secrets: never commit ---
+compile_server.json
+training_config.json
+*.env
+!*.env.example
+
+# --- Factory data and trained models (belong to the industry partner) ---
+dataset_shared/
+dataset*/
+ai_operator_audit/
+roi_calibration/
+training_state/
+train_staging/
+runs_shared/
+runs/
+local_runs/
+*.pt
+*.onnx
+*.har
+*.hef
+*.whl
+
+# --- Python / OS clutter ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.bak_*
+.DS_Store
+Thumbs.db
